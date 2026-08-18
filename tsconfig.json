@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/evidence/evidence" },
+    { "path": "packages/evidence/evidence-filesystem" },
+    { "path": "packages/evidence/tool-evidence" },
+    { "path": "packages/evidence/guard-completion" },
+    { "path": "packages/intent-router/intent-router" },
+    { "path": "packages/intent-router/tool-intent" },
+    { "path": "packages/review-separation/review-separation" },
+    { "path": "packages/review-separation/tool-review" },
+    { "path": "packages/review-separation/policy-automatic" }
+  ]
+}

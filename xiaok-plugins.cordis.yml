@@ -1,0 +1,45 @@
+# Mount the xiaok plugin set into DeepSeek Harness.
+# Requires: the harness loads .cordis.yml deployment files (see
+# examples/mcp-memory/*.cordis.yml in the deepseek-harness repo) and the
+# @xiaok packages are resolvable (pnpm workspace link or file: install).
+
+- insert:
+    # Plugin 1: evidence-based delivery ("done" = verified artifacts)
+    - id: evidence
+      name: '@xiaok/dsh-evidence'
+      config:
+        cwd: !!js process.cwd()
+    - id: evidence-filesystem
+      name: '@xiaok/dsh-evidence-filesystem'
+    - id: tool-evidence
+      name: '@xiaok/dsh-tool-evidence'
+    - id: guard-completion
+      name: '@xiaok/dsh-guard-completion'
+      config:
+        onFail: remind        # allow | remind | warn
+
+    # Plugin 2: intent routing + single-active-step run contracts
+    - id: intent-router
+      name: '@xiaok/dsh-intent-router'
+      config:
+        promptStyle: strict   # strict | advisory
+    - id: tool-intent
+      name: '@xiaok/dsh-tool-intent'
+
+    # Plugin 3: maker/checker review separation
+    - id: review-separation
+      name: '@xiaok/dsh-review-separation'
+      config:
+        reviewerProvider: spawn-in-process   # any ctx.subagents provider; use a DIFFERENT provider than the worker
+        criteria:
+          - The deliverable matches the stated summary
+          - Claimed artifacts exist and are inspectable
+          - No unrelated files changed
+    - id: tool-review
+      name: '@xiaok/dsh-tool-review'
+    - id: review-policy-automatic
+      name: '@xiaok/dsh-review-policy-automatic'
+      config:
+        rules:
+          - prefixes: ['docs-']
+            reason: documentation-only changes
