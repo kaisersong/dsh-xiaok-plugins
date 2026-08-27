@@ -77,5 +77,3 @@ export function registerAll(store: Context['evidenceStore'], cwd: string, fs: Fs
     return validator(input)
   })
 }
-
-export default apply

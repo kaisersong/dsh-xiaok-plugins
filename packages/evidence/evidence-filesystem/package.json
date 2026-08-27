@@ -22,11 +22,11 @@
   "license": "MIT",
   "peerDependencies": {
     "@deepseek-ai/cordis": "4.0.1",
-    "@xiaok/dsh-evidence": "*"
+    "@xiaok/dsh-evidence": "workspace:*"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.0.1",
-    "@xiaok/dsh-evidence": "*"
+    "@xiaok/dsh-evidence": "workspace:*"
   },
   "dsh": {
     "bundle": {

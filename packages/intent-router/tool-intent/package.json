@@ -18,13 +18,13 @@
   "license": "MIT",
   "peerDependencies": {
     "@deepseek-ai/cordis": "4.0.1",
-    "@deepseek-ai/dsh-tools": "0.1.0-rc.6",
-    "@xiaok/dsh-intent-router": "*"
+    "@deepseek-ai/dsh-tools": "0.1.1-rc.2",
+    "@xiaok/dsh-intent-router": "workspace:*"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.0.1",
-    "@deepseek-ai/dsh-tools": "0.1.0-rc.6",
-    "@xiaok/dsh-intent-router": "*"
+    "@deepseek-ai/dsh-tools": "0.1.1-rc.2",
+    "@xiaok/dsh-intent-router": "workspace:*"
   },
   "dsh": {
     "bundle": {

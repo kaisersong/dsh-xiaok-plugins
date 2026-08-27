@@ -1,1 +1,3 @@
-[]
+- insert:
+    - id: dsh-guard-completion
+      name: '@xiaok/dsh-guard-completion'

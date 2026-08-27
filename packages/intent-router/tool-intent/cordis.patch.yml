@@ -1,1 +1,3 @@
-[]
+- insert:
+    - id: dsh-tool-intent
+      name: '@xiaok/dsh-tool-intent'

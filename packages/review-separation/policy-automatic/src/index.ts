@@ -32,5 +32,3 @@ export function apply(ctx: Context, config: PolicyConfig = {}): void {
     }, `automatic(${rules.length} rules)`)
   })
 }
-
-export default apply

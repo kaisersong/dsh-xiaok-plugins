@@ -1,1 +1,3 @@
-[]
+- insert:
+    - id: dsh-review-policy-automatic
+      name: '@xiaok/dsh-review-policy-automatic'

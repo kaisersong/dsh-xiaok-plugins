@@ -19,8 +19,7 @@
     "rootDir": "src",
     "outDir": "lib",
     "tsBuildInfoFile": "lib/.tsbuildinfo",
-    "allowImportingTsExtensions": true,
-    "emitDeclarationOnly": true
+    "rewriteRelativeImportExtensions": true
   },
   "include": [
     "src"

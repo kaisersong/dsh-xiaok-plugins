@@ -118,5 +118,3 @@ export function apply(ctx: Context, config: unknown = undefined): void {
   }))
   })
 }
-
-export default apply

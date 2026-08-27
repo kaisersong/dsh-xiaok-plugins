@@ -1,1 +1,3 @@
-[]
+- insert:
+    - id: dsh-review-separation
+      name: '@xiaok/dsh-review-separation'

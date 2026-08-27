@@ -63,5 +63,3 @@ export function apply(ctx: Context, config: GuardConfig = {}): void {
     }))
   })
 }
-
-export default apply

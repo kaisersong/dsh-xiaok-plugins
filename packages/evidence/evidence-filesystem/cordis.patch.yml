@@ -1,1 +1,3 @@
-[]
+- insert:
+    - id: dsh-evidence-filesystem
+      name: '@xiaok/dsh-evidence-filesystem'
