@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "xiaok-native Cordis plugins for DeepSeek Harness: evidence-based delivery, intent routing, and review separation",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "build": "tsc -b",
     "test": "vitest run",
